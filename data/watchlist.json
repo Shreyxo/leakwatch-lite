@@ -1,0 +1,45 @@
+{
+  "companies": [
+    {
+      "id": "zylopay",
+      "name": "ZyloPay",
+      "domains": [
+        "zylopay.test"
+      ],
+      "brand_names": [
+        "ZyloPay"
+      ],
+      "app_names": [
+        "ZyloPay Wallet"
+      ]
+    },
+    {
+      "id": "mitrasec",
+      "name": "Mitra Securities",
+      "domains": [
+        "mitrasec.test"
+      ],
+      "brand_names": [
+        "Mitra Securities"
+      ],
+      "app_names": [
+        "Mitra Trade app",
+        "Mitra Trade"
+      ]
+    },
+    {
+      "id": "indravati",
+      "name": "Indravati Co-operative Bank",
+      "domains": [
+        "indravatibank.test"
+      ],
+      "brand_names": [
+        "Indravati Co-operative Bank",
+        "Indravati Bank"
+      ],
+      "app_names": [
+        "Indravati Mobile"
+      ]
+    }
+  ]
+}

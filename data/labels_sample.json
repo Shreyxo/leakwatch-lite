@@ -1,0 +1,205 @@
+{
+  "note": "Correct answers for 40 posts. 'company' is null when the post is about none of the clients.",
+  "labels": [
+    {
+      "post_id": "t-074",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-097",
+      "company": "ZyloPay",
+      "type": "other"
+    },
+    {
+      "post_id": "t-092",
+      "company": "Mitra Securities",
+      "type": "other"
+    },
+    {
+      "post_id": "t-018",
+      "company": "Indravati Co-operative Bank",
+      "type": "credential leak"
+    },
+    {
+      "post_id": "t-038",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-043",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-087",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-026",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-022",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-017",
+      "company": "ZyloPay",
+      "type": "fake app"
+    },
+    {
+      "post_id": "t-067",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-028",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-106",
+      "company": "ZyloPay",
+      "type": "phishing"
+    },
+    {
+      "post_id": "f-048",
+      "company": "Mitra Securities",
+      "type": "credential leak"
+    },
+    {
+      "post_id": "f-023",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-040",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-080",
+      "company": "ZyloPay",
+      "type": "other"
+    },
+    {
+      "post_id": "t-068",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-110",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-076",
+      "company": "Mitra Securities",
+      "type": "fake app"
+    },
+    {
+      "post_id": "t-061",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-049",
+      "company": "ZyloPay",
+      "type": "data sale"
+    },
+    {
+      "post_id": "f-032",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-012",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-052",
+      "company": "Indravati Co-operative Bank",
+      "type": "data sale"
+    },
+    {
+      "post_id": "t-011",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-035",
+      "company": "Mitra Securities",
+      "type": "data sale"
+    },
+    {
+      "post_id": "t-071",
+      "company": "Mitra Securities",
+      "type": "other"
+    },
+    {
+      "post_id": "t-009",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-033",
+      "company": "Indravati Co-operative Bank",
+      "type": "data sale"
+    },
+    {
+      "post_id": "t-100",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-001",
+      "company": "ZyloPay",
+      "type": "data sale"
+    },
+    {
+      "post_id": "f-057",
+      "company": "ZyloPay",
+      "type": "other"
+    },
+    {
+      "post_id": "f-050",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-004",
+      "company": "Mitra Securities",
+      "type": "phishing"
+    },
+    {
+      "post_id": "t-048",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-031",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-040",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "t-023",
+      "company": null,
+      "type": null
+    },
+    {
+      "post_id": "f-046",
+      "company": null,
+      "type": null
+    }
+  ]
+}
